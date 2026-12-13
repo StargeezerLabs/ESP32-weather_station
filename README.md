@@ -4,7 +4,7 @@ Two Arduino sketches for an ESP32-based weather station. Both versions read temp
 
 The two sketches use the same sensor arrangement and display hardware. The main difference is that **`weather_station_no_net.ino` calculates and displays altitude**, while **`weather_station_esp32_no_net.ino` does not**.
 
-> **Naming note:** Despite `no_net` in the filenames, these sketches use Wi-Fi to serve a web page on the local network. They do not require an Internet connection or an external weather service.
+> **Naming note:** Despite `no_net` in the filenames, these sketches use Wi-Fi to serve a web page on the local network. They do not require an Internet connection or an external weather service.  The 'no_net' designation means I removed the SSID and password of my network from the code.
 
 ## Sketch versions
 
